@@ -1,0 +1,641 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+.marq {
+  background-color: #1F1F1F;
+  color: white;
+  width: 100vw;
+  height: 48px;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.marqi {
+  margin-right: 50%;
+}
+
+.my-trend {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  height: 48px;
+  align-items: center;
+  gap: 20px;
+}
+
+.line {
+  height: 0px;
+  width: 480px;
+  border: 1px #ffc7d1 solid;
+}
+
+.trend-text {
+  width: 299px;
+  height: 48px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.trend-text h1 {
+  font-size: 36px;
+}
+
+.img-box {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+.my-cards {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 2px;
+}
+
+.parent {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.text-box {
+  height: 90px;
+  width: 147px;
+  text-align: center;
+}
+
+.text-box p {
+  height: 25px;
+}
+
+.price-box {
+  height: 25px;
+  display: flex;
+  gap: 5px;
+  justify-content: center;
+}
+
+.text-box h1 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 3px;
+}
+
+.price-box p {
+  text-decoration: line-through;
+  margin-top: 3px;
+  color: red;
+  font-size: 12px;
+}
+
+.size-box {
+  height: 38px;
+  width: 236px;
+  display: flex;
+  justify-content: space-evenly;
+  text-align: center;
+}
+
+.inner-size-box {
+  text-align: center;
+  border: 1px solid;
+  height: 38px;
+  width: 38px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  border-radius: 5px;
+  background-color: #E6E6E6;
+  cursor: pointer;
+}
+
+.btn {
+  background-color: #96041f;
+  width: 170px;
+  height: 48px;
+  align-items: center;
+  cursor: pointer;
+  margin-top: 45px;
+  color: white;
+  border: 0px;
+}
+
+.banner-box {
+  width: 100vw;
+  margin: 0;
+  padding: 0;
+  margin-top: 45px;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  transform: translateX(-50%);
+}
+
+.banner-box img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+/* Tshirts component css */
+.outer {
+  margin-top: 45px;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 100%;
+}
+
+.img-box2 {
+  position: relative;
+  height: 432px;
+  width: 360px;
+}
+
+.img-box2 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bottom-strip {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 69px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  -webkit-backdrop-filter: blur(64px);
+  backdrop-filter: blur(64px);
+  color: white;
+  font-size: 20px;
+}
+
+/* Tshirts component css ends here*/
+
+
+
+
+.main-div {
+  margin: 40px;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.offers-parent-box {
+  height: 652px;
+  width: 100%;
+  margin-top: 45px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.offer-box1 {
+  height: 652px;
+  width: 548px;
+  background-color: #CCCEA7;
+  align-items: center;
+}
+
+.offer-box2 {
+  height: 652px;
+  width: 548px;
+  background-color: #D6BEBE;
+  align-items: center;
+}
+
+.offers-parent-box h1 {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.offers-parent-box h2 {
+  font-size: 75px
+}
+
+
+
+
+
+/*  Rishabh Rawat Work */
+
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+.info-footer {
+  font-family: "Playfair Display", serif;
+  margin-top: 70px;
+  height: fit-content;
+  background-color: #f8f6f5;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  position: relative;
+  text-align: center;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.info-item {
+  text-align: center;
+  position: relative;
+
+}
+
+.info-item img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+
+/* Optional: add vertical dividers */
+.info-item:not(:last-of-type)::after {
+  content: '';
+  position: absolute;
+  left: 100%;
+  top: 50%;
+  transform: translateX(50%) translateY(-50%);
+  height: 79px;
+  width: 1px;
+  background-color: #eec8cc;
+}
+
+
+
+/* Responsive */
+@media (max-width: 780px) {
+  .grid-box::after {
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 0;
+    overflow: hidden;
+    width: 550px;
+    height: 270px;
+  }
+
+  .img-box {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .info-footer {
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 0;
+    overflow: hidden;
+  }
+  
+
+  .info-item::after {
+    display: none;
+  }
+}
+
+.circle-container {
+  position: relative;
+  height: 90px;
+  /* height of your footer */
+  background-color: #f8f6f5;
+  overflow: hidden;
+}
+
+.circle {
+  width: 120px;
+  height: 120px;
+  background-color: #7c0015;
+  border-radius: 50%;
+  position: absolute;
+  top: 0;
+}
+
+.left-circle {
+  left: 0;
+  transform: translate(-60%, 50%);
+}
+
+.right-circle {
+  right: 0;
+  transform: translate(60%, -50%);
+
+}
+
+.subscribe-wrapper {
+  font-family: "Playfair Display", serif;
+  position: relative;
+  background: linear-gradient(to right, #a51629, #8f001a);
+  /* or solid #8f001a */
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  color: white;
+  height: 120px;
+  width: auto;
+  margin-left: 50px;
+  margin-right: 50px;
+  margin-top: 65px;
+}
+
+.mask {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.mask.left {
+  left: 0;
+}
+
+.mask.right {
+  right: 0;
+  transform: scaleX(-1);
+}
+
+.subscribe-box {
+  font-family: "Playfair Display", serif;
+  text-align: center;
+  max-width: 600px;
+  width: 100%;
+  position: relative;
+  z-index: 2;
+}
+
+.subscribe-box h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.input-container {
+  display: flex;
+  width: 100%;
+}
+
+.input-container input {
+  flex: 1;
+  padding: 12px 16px;
+  border: none;
+  outline: none;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white;
+  font-size: 16px;
+}
+
+.input-container button {
+  background-color: white;
+  font-size: medium;
+  font-family: "Playfair Display", serif;
+  color: #8f001a;
+  padding: 12px 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.input-container button:hover {
+  background-color: #f3f3f3;
+}
+
+.footer {
+  background-color: #f9f9f9;
+  padding: 40px 20px 0;
+  font-family: Arial, sans-serif;
+  margin-bottom: 0px;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 200px;
+  text-align: justify;
+}
+
+.footer-column h4 {
+  color: #8f001a;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.footer-column p {
+  color: #444;
+  line-height: 1.5;
+}
+
+.social-icons {
+  margin-top: 15px;
+}
+
+.social-icons i {
+  margin-right: 10px;
+  font-size: 20px;
+  color: white;
+  background-color: #8f001a;
+  padding: 8px;
+  border-radius: 50%;
+}
+
+.footer-bottom {
+  background-color: #2b0b0b;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  margin-bottom: 0px;
+}
+
+#inst {
+  height: 30px;
+  width: 30px;
+  margin: 5px;
+}
+
+.footer-divider {
+  border: none;
+  height: 1px;
+  background-color: #e0e0e0;
+  /* light gray */
+  margin: 40px 0;
+  /* spacing above and below */
+  width: 100%;
+}
+
+
+
+/* For subscribe button responsiveness*/
+@media (max-width: 430px) {
+  .input-container {
+    flex-direction: column;
+    align-items: stretch; /* makes input and button take full width */
+  }
+
+  .subs-btn {
+    width: 100%;
+  }
+}
+
+
+
+/* Ritesh Yadav CSS */
+.top-bar {
+  padding: 8px 16px;
+  display: flex;
+  font-size: 14px;
+  color: #fff;
+  background-color: #000;
+}
+
+/* components/Header/Header.css */
+.header {
+  margin: 0%;
+  background-color: white;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 30px;
+  padding-right: 30px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.navHead {
+  position: relative;
+}
+
+.navHead ul {
+  display: flex;
+  text-decoration: none;
+  flex-wrap: wrap;
+  list-style: none;
+  justify-self: start;
+  gap: 20px;
+}
+
+.dropdown {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  background: whitesmoke;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  min-width: 150px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 10;
+}
+
+.dropdown button{
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.dropdown button:hover {
+  background: #f0f0f0;
+}
+
+#loggedIn {
+  border-color: #a51629;
+}
+
+.nav_logo {
+  height: 50px;
+  width: 50px;
+  margin-top: 1%;
+  border-radius: 50%;
+}
+
+.header ul {
+  text-decoration: none;
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  justify-self: start;
+  gap: 20px;
+}
+
+
+
+.header-icons {
+  justify-content: end;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+
+}
+
+.icon {
+  font-size: 25px;
+  font-weight: bold;
+
+}
+
+.section {
+  padding: 30px;
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.section img {
+  border-radius: 50%;
+}
+
+.grid-box {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+}
